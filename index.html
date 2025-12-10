@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+     integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+    <title>WWw.job-jay-shop.com</title>
+</head>
+<body>
+       
+ 
+    <nav>
+        <div class="logo">MOON</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#shop">Shop</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-icons">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="11" cy="11" r="8"></circle>
+                <path d="m21 21-4.35-4.35"></path>
+            </svg>
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+            </svg>
+              <a href="" style="color: #2C2C2C;"><i class="fa-solid fa-cart-arrow-down"></i></a>
+        </div>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Sidebar Filters -->
+        <aside class="sidebar">
+            <div class="filter-section">
+                <h3>Showing 120 items </h3>
+                <hr>
+            </div>
+
+            <div class="filter-section">
+                <h3>Categories</h3>
+                <div class="checkbox-group">
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="decor">
+                        <label for="decor">Dinnerware</label>
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="furniture">
+                        <label for="furniture">Ceramic</label>
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="ceramic">
+                        <label for="ceramic">Decor Art</label>
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="accessories">
+                        <label for="accessories">Gifts sets </label>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <div class="filter-section">
+                <h3>Price Range</h3>
+                <div class="price-range">
+                    <input type="number" class="price-input" placeholder="Min" value="0">
+                    <input type="number" class="price-input" placeholder="Max" value="500">
+                </div>
+            </div>
+            <hr>
+            <div class="filter-section">
+                <h3>Color</h3>
+                <div class="color-dots">
+                    <div class="color-dot" style="background:rgba(198, 155, 123, 1);"></div>
+                    <div class="color-dot" style="background:rgba(204, 216, 206, 1) ;"></div>
+                    <div class="color-dot" style="background: rgba(180, 85, 93, 1);"></div>
+                    <div class="color-dot" style="background: rgba(155, 146, 161, 1);"></div>
+                    <div class="color-dot" style="background: #2C2C2C;"></div>
+                    
+                </div>
+            </div>
+            <hr>
+
+            <div class="filter-section">
+                <h3>Tags</h3>
+                <div class="tags">
+                    <div class="tag">Dinnerware</div>
+                    <div class="tag">Ceramic</div>
+                    <div class="tag">Furniture</div>
+                    <div class="tag">Decor Art</div>
+                    <div class="tag">Natural</div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="shop-header">
+                <div class="results-count">Showing 9 products</div>
+                <select class="sort-dropdown">
+                    <option>Sort by: Popularity</option>
+                    <option>Sort by: Name</option>
+                    <option>Sort by: Price (Low to High)</option>
+                    <option>Sort by: Price (High to Low)</option>
+                </select>
+            </div>
+
+            <div class="product-grid">
+                <!-- Product Card 1 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="./imag/pjp1.jpg" alt="">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Small Ecru Ceramic Compote</h3>
+                         <div class="product-price">$49.00</div>
+                        <p class="product-description">Lorem ipsum dolor sit amet conse bolli tetur adipiscing elit.</p>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product Card 2 -->
+                <div class="product-card">
+                    <div class="product-image">
+                       <img src="./imag/2.jpg" alt="">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Porcelain Dinner Plate</h3>
+                        <div class="product-price">$49.00</div>
+                        <p class="product-description">Lorem ipsum dolor sit amet conse bolli tetur .</p>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product Card 3 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="./imag/3.jpg" alt="">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Warrick White Vase 20 </h3>
+                        <div class="product-price">$68.00</div>
+                        <p class="product-description">Lorem ipsum dolor sit amet conse bolli tetur adipiscing elit tortor eu.</p>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product Card 4 -->
+                <div class="product-card">
+                    <div class="product-image">
+                       <img src="./imag/4.jpg" alt="">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Marin White Dinner Plate</h3>
+                        <div class="product-price">$49.00</div>
+                        <p class="product-description">Lorem ipsum dolor sit amet conse.</p>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product Card 5 -->
+                <div class="product-card">
+                    <div class="product-image">
+                       <img src="./imag/5.jpg" alt="">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Tall Cream Ceramic Vase</h3>
+                        <div class="product-price">$79.00</div>
+                        <p class="product-description">Lorem ipsum dolor sit amet conse bolli tetur adipiscing elit.</p>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product Card 6 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="./imag/6.jpg" alt="">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Luana Bowl</h3>
+                        <div class="product-price">$49.00</div>
+                        <p class="product-description">Lorem ipsum dolor sit amet conse bolli tetur adipiscing elit tortor eu.</p>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>MOON</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipiscing elit aliquam mauris sed ma</p>
+                <div class="social-icons">
+                    <div class="social-icon"><i class="fa-brands fa-facebook"></i></div>
+                    <div class="social-icon"><i class="fa-brands fa-linkedin"></i></div>
+                    <div class="social-icon"><i class="fa-brands fa-twitter"></i></div>
+                    <div class="social-icon"><i class="fa-brands fa-google"></i></div>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>About us</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Mission</a></li>
+                    <li><a href="#">Our team</a></li>
+                    <li><a href="#">Testimonials</a></li>
+                    <li><a href="#">Privacy policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Services</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Web design</a></li>
+                    <li><a href="#">Web development</a></li>
+                    <li><a href="#">Mobile design</a></li>
+                    <li><a href="#">Branding design</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Portfolio</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Corporate websites</a></li>
+                    <li><a href="#">E-commerce</a></li>
+                    <li><a href="#">Mobile apps</a></li>
+                    <li><a href="#">UI/UX projects</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; Copyright © 2023 Moon| All Rights Reserved | Terms and Conditions | Privacy Policy</p>
+        </div>
+    </footer>
+
+
+
+    <script src="./js/app.js"></script>
+</body>
+</html>
